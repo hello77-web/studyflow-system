@@ -1,0 +1,20 @@
+{
+  "name": "studyflow-system",
+  "version": "1.0.0",
+  "description": "StudyFlow Learning Task Management System",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "lint": "eslint ."
+  },
+  "keywords": ["learning", "task", "management", "study"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "eslint": "^8.0.0"
+  }
+}
